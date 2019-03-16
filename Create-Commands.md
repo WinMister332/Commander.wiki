@@ -87,6 +87,11 @@ public class Echo : CMD.Command
                 Console.WriteLine($"{s}");
             }
         }
+        else
+        {
+            //Tell the invoker to throw the command syntax.
+            ThrowSyntax = true; //This will display the syntax instead of letting the command continue.
+        }
     }
 
     public override string Syntax() => "[message | <@on | @off>]\n" +
