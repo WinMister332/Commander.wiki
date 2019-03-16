@@ -3,5 +3,5 @@
 * [Setup Command Processor](https://github.com/WinMister332/WMCommandFramework/wiki/Setup-Command-Processor-(.NETStandard-&-WinForms))
 * [Creating Custom Commands](https://github.com/WinMister332/WMCommandFramework/wiki/Create-Commands)
 
-### Setup (COSMOS (C# Open-Source Managed Operating System))
-* WIP Sorry... :(
+### Setup (CosmosOS)
+* WIP
