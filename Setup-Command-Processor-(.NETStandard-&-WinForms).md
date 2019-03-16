@@ -77,8 +77,7 @@ public Program()
 
 Finally, we want to run the command processor. The processor detects text inputted to the console and forwards it to the "CommandInvoker" to be parsed and invoked along with any arguments.
 Add this final line to your "Run()" method to process commands.
-`processor.Process();`
-`processor.Process();` takes 1 additional value. The boolean (true/false) will determine if the processor will infinitely loop and continue detecting commands until `processor.ExitProcessor` is true. If you're using your own loop, do NOT add this.
+`processor.Process();` takes 1 additional overload. The boolean (true/false) will determine if the processor will infinitely loop and continue detecting commands until `processor.ExitProcessor` is true. If you're using your own loop, do NOT add this.
 
 Now that you've setup the command processor to use and invoke commands your "Main" class should look like this.
 
