@@ -112,3 +112,6 @@ public class Program
 ```
 
 You can now type commands into the terminal and they're processed for you. If you want to create commands read the "Create Commands" page of this wiki.
+
+Read Next:
+* [Create Commands](https://github.com/WinMister332/WMCommandFramework/wiki/Create-Commands)
