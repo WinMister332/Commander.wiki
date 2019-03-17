@@ -4,4 +4,4 @@
 * [Creating Custom Commands](https://github.com/WinMister332/WMCommandFramework/wiki/Create-Commands)
 
 ### Setup ([Cosmos](https://www.github.com/CosmosOS/Cosmos))
-* WIP
+* [Getting Started](https://github.com/WinMister332/WMCommandFramework/wiki/Getting-Started)
