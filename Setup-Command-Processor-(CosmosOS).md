@@ -1,3 +1,5 @@
+### I will continue this page later, sorry for the inconvenience.
+
 Once you've installed the WMCommandFramework DLL or the Nuget package and installed [COSMOS](https://www.github.com/CosmosOS/Cosmos)you need to setup your COSMOS kernel to be able to use the `CommandProcessor`.
 
 To do this you must first add a 'using' directive for this framework in your main kernel class.
