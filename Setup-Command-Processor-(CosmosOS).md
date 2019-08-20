@@ -33,7 +33,7 @@ processor.Message = new CMD.TerminalMessage(
     );
 ```
 
-That's pretty much all that is needing for setup, the last thing to do is to call the 'Proccess()' function which will start processing command input.
+That's pretty much all that is needed for setup, the last thing to do is to call the 'Proccess()' function which will start processing command input.
 
 Go to your 'Run()' function, and enter the code: `processor.Process(false);`, the boolean value 'false' tells the processor whether or not it should loop the process function automatically, we don't need that since the 'Run()' method already loops through all code in it's function, so having the processor do that too would be redundant.
 
